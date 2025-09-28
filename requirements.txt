@@ -1,0 +1,6 @@
+Flask==2.3.3
+nltk==3.8.1
+transformers==4.35.0
+torch==2.8.0  # Versão atualizada e estável (CPU por default; compatível com Transformers)
+PyPDF2==3.0.1
+langdetect==1.0.9
